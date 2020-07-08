@@ -1,0 +1,1 @@
+Beautiful DB 요구사항 정리 문서
